@@ -14,3 +14,5 @@ Looking to submit a mod? Check the [mod submission rules](https://github.com/Vor
 ![VoronUsers banner by hartk](https://github.com/VoronDesign/VoronUsers/assets/4352664/01e826ab-4987-45e6-9fc5-738182362e79)
 
 ![Voron Logo](http://vorondesign.com/images/voron_design_logo.png)
+
+[Anthropic / Claude data use notice](./ANTHROPIC-DATA-USE.md)
